@@ -11,7 +11,7 @@ dependencies = [
     "duckdb>=1.5.5",
     "numpy>=2.0",
     "prompt-toolkit>=3.0.53",
-    "pyarrow>=25.0.1",
+    "pyarrow>=26.0.1",
     "rich>=15.0.0",
     "typesafe-sdk>=0.7.0",
 ]
